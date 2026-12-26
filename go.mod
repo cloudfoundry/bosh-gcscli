@@ -4,8 +4,8 @@ go 1.26.12
 
 require (
 	cloud.google.com/go/storage v1.72.0
-	github.com/onsi/ginkgo/v2 v2.40.0
-	github.com/onsi/gomega v1.47.2
+	github.com/onsi/ginkgo/v2 v2.40.3
+	github.com/onsi/gomega v1.47.5
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/api v0.319.0
 )
